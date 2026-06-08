@@ -1,0 +1,61 @@
+/* Contendor reutilizable */
+
+.contenedor {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* objeto: aviso (forma) */
+
+.aviso {
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin: 10px 0;
+    font-size: 14px;
+    font-weight: 500;
+    border: 2px solid transparent;
+}
+
+
+/* skins (color/tipo) */
+
+.aviso--exito {
+    background: #e6f9ed;
+    color: #1e7e34;
+    border-color: #1e7e34;
+}
+
+.aviso--error {
+    background: #fdecea;
+    color: #b71c1c;
+    border-color: #b71c1c;
+
+}
+
+.aviso--warning {
+    background: #fff4e5;
+    color: #b26a00;
+    border-color: #b26a00;
+}
+
+
+.aviso--info {
+    background: #e8f4fd;
+    color: #0b5494;
+    border-color: #0b5494;
+}
+
+/* segundo objeto: chip (reusa skin) */
+
+
+.chip {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    margin: 5px;
+}

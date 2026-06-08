@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit de avisos OOCSS</title>
+    <link rel="stylesheet" href="estilos.css">
+
+     
+</head>
+<body>
+
+    <!-- Contenedor reutilizable -->
+
+    <section class="contenedor">
+
+        <h2>Panel de sistema</h2>
+
+        <!-- Avisos -->
+
+        <div class="aviso aviso--exito">
+        Guardado con éxito 🎉
+        </div>
+
+        <div class="aviso aviso--error">
+        Algo salió mal ❌
+        </div>
+
+    </section>
+
+    <!-- mismo objeto en el mismo contenedor -->
+
+    <section class="contenedor">
+        <h2>Centro de notificaciones</h2>
+
+        <div class="aviso aviso--info">
+        Nuevo mensaje disponible 💬
+        </div>
+
+        <div class="aviso aviso--warning">
+        Cuidado: acción irreversible ⚠️ 
+        </div>
+    </section>
+    
+    <!-- chips (otro objeto que reutiliza skins) -->
+
+    <section class="contenedor">
+
+        <h2>Etiquetas</h2>
+
+        <span class="chip aviso--exito">Activo</span>
+        <span class="chip aviso--error">Bloqueado</span>
+        
+    </section>
+</body>
+</html>
