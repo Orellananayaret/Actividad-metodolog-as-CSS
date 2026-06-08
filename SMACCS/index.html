@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mini-dasboard</title>
+    
+    <!-- css -->
+
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="module.css">
+    <link rel="stylesheet" href="state.css">
+    <link rel="stylesheet" href="theme.css">
+
+     
+</head>
+<body class="theme">
+
+    <div class="l-dashboard">
+
+    <aside class="l-sidebar">
+        <h2>Panel</h2>
+
+        <button class="btn" id="themeToggle">🌙</button>
+
+        <nav class="menu">
+            <a href="#" class="menu__item is-active">Inicio</a>
+            <a href="#" class="menu__item">Tareas</a>
+            <a href="#" class="menu__item">Estadísticas</a>
+        </nav>
+    </aside>
+
+    <!-- contenido -->
+
+    <main class="l-content">
+        <section class="stats">
+            
+            <div class="card">
+                <h3>Usuario</h3>
+                <p>120</p>
+            </div>
+
+            <div class="card">
+                <h3>Ventas</h3>
+                <p>54</p>
+            </div>
+
+        </section>
+
+        <section class="tasks">
+            <h2>Tareas</h2>
+
+            <ul>
+                <li class="task">Aprender SMACSS</li>
+                <li class="task is-completed">Subir Proyecto</li>
+                <li class="task">Revisar CSS</li>
+            </ul>
+
+            <button class="btn" id="completeToggle">Marcar primera tarea</button>
+
+        </section>
+
+    </main>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

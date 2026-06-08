@@ -1,0 +1,38 @@
+/* css module */
+
+.btn {
+    padding: 10px 14px;
+    border: none;
+    cursor: pointer;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+.menu {
+    margin-top: 20px;
+}
+
+.menu__item {
+    display: block;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+.card {
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px;
+    display: inline-block;
+    width: 120px;
+}
+
+.stats {
+    display: flex;
+    gap: 10px;
+}
+
+.task {
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+}

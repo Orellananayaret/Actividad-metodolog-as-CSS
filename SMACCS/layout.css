@@ -1,0 +1,16 @@
+/* css l */
+
+.l-dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+.l-sidebar {
+    width: 220px;
+    padding: 20px;
+}
+
+.l-content {
+    flex: 1;
+    padding: 20px;
+}
